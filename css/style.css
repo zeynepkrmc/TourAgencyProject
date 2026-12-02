@@ -1,0 +1,549 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* Navigation bar */
+
+/* Navigation bar */
+
+.navbar {
+    background: #243b55;
+    padding: 22px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-left: auto;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar nav a:hover {
+    color: #b7d9ff;
+}
+
+/* Hero section */
+
+.hero {
+    background: linear-gradient(135deg, #243b55, #46799d);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 0 0 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+/* Main content */
+
+.container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+/* Tour cards */
+
+.tour-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.tour-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+}
+
+.tour-card:hover {
+    transform: translateY(-5px);
+}
+
+.tour-image {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.tour-content {
+    padding: 22px;
+}
+
+.tour-content h3 {
+    color: #243b55;
+    font-size: 21px;
+    margin-top: 0;
+}
+
+.duration {
+    color: #777;
+    font-size: 14px;
+}
+
+.description {
+    line-height: 1.6;
+    color: #555;
+    min-height: 75px;
+}
+
+.price {
+    color: #1769aa;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.price-label {
+    color: #777;
+    font-size: 13px;
+    margin-top: 0;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background: #243b55;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background: #385b80;
+}
+
+.hero .btn {
+    background: white;
+    color: #243b55;
+    font-weight: bold;
+}
+
+.tour-content .btn {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Footer */
+
+footer {
+    background: #243b55;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar nav {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .tour-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Customer Dashboard */
+
+.welcome-card {
+    background: linear-gradient(135deg, #243b55, #46799d);
+    color: white;
+    padding: 40px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.welcome-card h1 {
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.welcome-card p {
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.dashboard-card h2 {
+    color: #243b55;
+    margin-top: 0;
+}
+
+.dashboard-card p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Reservation statistics */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.stat-card h2 {
+    font-size: 36px;
+    color: #243b55;
+    margin: 0;
+}
+
+.stat-card p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+.pending-stat h2 {
+    color: #b7791f;
+}
+
+.confirmed-stat h2 {
+    color: #15803d;
+}
+
+/* Responsive Dashboard */
+
+@media (max-width: 700px) {
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-card {
+        padding: 25px;
+    }
+}
+
+/* Tours Page */
+
+.page-banner {
+    background: linear-gradient(135deg, #243b55, #46799d);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.page-banner h1 {
+    font-size: 36px;
+    margin: 0 0 15px;
+}
+
+.page-banner p {
+    font-size: 17px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.section-header h2 {
+    color: #243b55;
+    font-size: 28px;
+    margin: 0;
+}
+
+.section-header span {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* Equal-height tour cards */
+
+.tour-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.tour-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.tour-content .description {
+    flex: 1;
+}
+
+@media (max-width: 600px) {
+    .page-banner h1 {
+        font-size: 28px;
+    }
+
+    .section-header h2 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .navbar nav {
+        margin-left: 0;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+/* Admin Activity Management */
+
+.activity-container {
+    max-width: 900px;
+}
+
+.admin-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.admin-card h2 {
+    color: #243b55;
+    margin-top: 0;
+}
+
+.activity-form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+.activity-form input,
+.activity-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.activity-form textarea {
+    resize: vertical;
+}
+
+.activity-form input:focus,
+.activity-form textarea:focus {
+    outline: none;
+    border-color: #1769aa;
+}
+
+.time-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.activity-form button {
+    margin-top: 25px;
+}
+
+.admin-activity-item {
+    background: #f8fafc;
+    border-left: 4px solid #243b55;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.admin-activity-item h3 {
+    color: #243b55;
+    margin: 10px 0;
+}
+
+.admin-activity-item p {
+    line-height: 1.6;
+}
+
+.activity-time {
+    color: #1769aa;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+.back-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    margin-bottom: 20px;
+    background: white;
+    color: #243b55;
+    border: 1px solid #243b55;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.back-btn:hover {
+    background: #243b55;
+    color: white;
+}
+
+.success {
+    color: #15803d;
+}
+
+.error {
+    color: #dc2626;
+}
+
+@media (max-width: 600px) {
+    .time-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-card {
+        padding: 20px;
+    }
+}
+
+/* Activity Edit and Delete Buttons */
+
+.activity-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.activity-actions form {
+    margin: 0;
+}
+
+.edit-btn,
+.delete-btn {
+    display: inline-block;
+    padding: 9px 18px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+    text-decoration: none;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 0;
+}
+
+.edit-btn {
+    background: #1769aa;
+}
+
+.edit-btn:hover {
+    background: #125487;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
